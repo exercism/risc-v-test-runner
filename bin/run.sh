@@ -80,9 +80,9 @@ finish_with() {
     echo "${slug}: done"
 }
 
-# A fault in the runner itself is still reported through results.json when
-# possible: an empty output directory tells the platform nothing. The work
-# directory is empty only when creating it is what failed.
+# A fault in the runner itself is still reported through results.json
+# when possible: an empty output directory tells the platform nothing.
+# The work directory is empty only when creating it is what failed.
 die() {
     echo "$*" >&2
     if [[ -n "${work_dir:-}" ]]; then
